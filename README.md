@@ -7,8 +7,8 @@
 
 💻 BSIT Graduate and AI native Full Stack Developer <br>
 🌐 Focused on Software Engineering, GenAI and  Web3 <br>
-🛠️ Interested in building useful products and startup ideas to solve real problems<br>
 📈 Exploring Crypto and blockchain technology <br>
+🛠️ Interested in building useful products and startup ideas to solve real problems<br>
 
 <!-- <img align="right" alt="grind" width="400" src=""> -->
 
